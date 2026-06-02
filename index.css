@@ -10,11 +10,15 @@ body{
 
 #calculator{
     font-family: arial,sans-serif;
-    background-color: black;
+    background-color: rgb(132, 76, 236);
     border-radius: 15px;
     max-width: 500px;
     overflow: hidden;
                                                              
+}
+
+#calculator{
+    background-color: cadetblue;
 }
 
 #display{
